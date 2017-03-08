@@ -1,1 +1,0 @@
-Welcome to the controle_carros_roubados_e_sinistrados wiki!
